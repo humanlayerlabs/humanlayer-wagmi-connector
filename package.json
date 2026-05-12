@@ -1,0 +1,48 @@
+{
+  "name": "@humanlayerlabs/wagmi-connector",
+  "version": "0.1.0",
+  "description": "HumanLayer wagmi connector — gate Web3 apps to verified humans only",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "humanlayer",
+    "wagmi",
+    "connector",
+    "web3",
+    "sybil",
+    "proof-of-humanity",
+    "human-score",
+    "base"
+  ],
+  "author": "HumanLayer Labs",
+  "license": "MIT",
+  "homepage": "https://humanlayer.network",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/humanlayerlabs/wagmi-connector"
+  },
+  "peerDependencies": {
+    "wagmi": ">=2.0.0",
+    "viem": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "viem": "^2.0.0",
+    "wagmi": "^2.0.0"
+  }
+}
